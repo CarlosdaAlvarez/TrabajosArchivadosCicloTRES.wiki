@@ -10,6 +10,8 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
   (b - a) * (f(a) + 4 * f(xBarra) + f(b)) / 6.0
 }
 
+---
+
 Características de la Función
 1. Es una Función de Orden Superior (Higher Order Function)
 ¿Qué significa?
