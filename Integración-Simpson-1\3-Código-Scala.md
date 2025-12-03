@@ -14,7 +14,8 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 
 ---
 
-### Características
+# Características
+---
 
 Recibe una o más funciones como parámetros, o
 
