@@ -1,3 +1,9 @@
+# 📘 Análisis de la Función: integracion
+
+---
+
+## 🔢 Código de la Función
+
 // --- INICIO DE CÓDIGO ---
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   val xBarra = (a + b) / 2.0
