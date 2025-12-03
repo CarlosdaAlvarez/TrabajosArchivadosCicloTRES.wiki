@@ -68,7 +68,6 @@ La función recibe 3 parámetros:
 Funcionamiento Paso a Paso
 
 Llamada de ejemplo:
-
 val resultado = integracion(x => -x*x + 8*x - 12, 3, 5)
 
 
