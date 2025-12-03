@@ -71,6 +71,8 @@ La función recibe 3 parámetros:
 
 ```scala
 val resultado = integracion(x => -x*x + 8*x - 12, 3, 5)
+```
+
 Paso 1: Recepción de parámetros
 scala
 Copiar código
