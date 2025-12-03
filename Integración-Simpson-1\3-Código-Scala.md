@@ -93,74 +93,97 @@ val xBarra = (a + b) / 2.0
 
 ---
 
-Paso 3: Evaluación de la función en tres puntos
+## Paso 3: Evaluación de la función en tres puntos
 
+```scala
 f(a) = f(3) = -(3)^2 + 8*3 - 12 = 3
 f(xBarra) = f(4) = -(4)^2 + 8*4 - 12 = 4
 f(b) = f(5) = -(5)^2 + 8*5 - 12 = 3
+```
+---
 
+## Paso 4: Aplicación de la fórmula de Simpson
 
-Paso 4: Aplicación de la fórmula de Simpson
-
+```scala
 (b - a) * (f(a) + 4 * f(xBarra) + f(b)) / 6.0
 = (5 - 3) * (3 + 4*4 + 3) / 6.0
 = 2 * 22 / 6.0
 = 44 / 6.0
 = 7.333333...
+```
 
+---
 
-Paso 5: Retorno del resultado
+## Paso 5: Retorno del resultado
 
+```scala
 return 7.333333...
+```scala
+
 
 Ventajas de este Diseño
-
-Reutilización
+---
+1. Reutilización
+---
 La misma función integracion puede calcular la integral de cualquier función:
 
+```scala
 integracion(x => x * x, 0, 2)           // ∫₀² x²dx
 integracion(x => Math.exp(x), 0, 1)     // ∫₀¹ eˣdx
 integracion(x => 1/(1+x*x), 0, 1)       // ∫₀¹ 1/(1+x²)dx
+```
+---
 
-
-Abstracción
+2. Abstracción
 No necesitamos saber los detalles de la función f, solo que recibe un Double y devuelve un Double.
-
-Composición
+---
+3. Composición
+---
 Podemos crear funciones más complejas combinando otras:
 
+```scala
 val g = (x: Double) => x * x
 val h = (x: Double) => 2 * x
 val f = (x: Double) => g(x) + h(x)  // f(x) = x² + 2x
 
 integracion(f, 0, 1)
+```
 
+---
 
-Inmutabilidad
+4. Inmutabilidad
+---
 Todos los valores son val, lo que hace el código más seguro y predecible.
 
-Cálculo de Errores
+# Cálculo de Errores
+Para evaluar la precisión del método, calculamos el error:
+
+```scala
 def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {  
   Math.abs(valorEsperado - valorObtenido)  
 }
+```
 
+Uso
+```scala
 val esperado = 7.33
 val obtenido = 7.333333
 val error = calcularError(esperado, obtenido)
 // Error: 0.003333...
+```
 
-Conceptos de Programación Funcional Aplicados
+## Conceptos de Programación Funcional Aplicados
 
-Funciones de Orden Superior
+1. Funciones de Orden Superior
 integracion recibe una función como parámetro.
 
-Inmutabilidad
+2. Inmutabilidad
 Todas las variables son val (no pueden cambiar).
 
-Expresiones vs Declaraciones
+3. Expresiones vs Declaraciones
 Todo es una expresión que devuelve un valor.
 
-Sin Efectos Secundarios
+4. Sin Efectos Secundarios
 La función no modifica ningún estado externo.
 Solo depende de sus parámetros.
 Siempre devuelve el mismo resultado para los mismos parámetros.
