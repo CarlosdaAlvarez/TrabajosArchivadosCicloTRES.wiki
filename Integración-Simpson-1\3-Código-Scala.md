@@ -134,6 +134,7 @@ integracion(x => 1/(1+x*x), 0, 1)       // ∫₀¹ 1/(1+x²)dx
 ---
 
 ## 2. Abstracción
+
 No necesitamos saber los detalles de la función f, solo que recibe un Double y devuelve un Double.
 ---
 ## 3. Composición
