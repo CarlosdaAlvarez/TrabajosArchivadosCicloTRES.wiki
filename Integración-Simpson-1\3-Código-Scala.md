@@ -1,5 +1,5 @@
 # 📘 Análisis de la Función - integracion
-
+scala
 ## Código de la función
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   val xBarra = (a + b) / 2.0
