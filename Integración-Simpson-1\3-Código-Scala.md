@@ -63,25 +63,35 @@ La función recibe 3 parámetros:
 - **Significado:** El resultado de la aproximación de la integral (valor numérico).  
 - **Ejemplo:** Si calculamos \(\int_3^5 (-x^2 + 8x - 12) dx\), devuelve 7.333333...
 
-Funcionamiento Paso a Paso
+---
 
-Llamada de ejemplo:
+# Funcionamiento Paso a Paso
+Vamos a analizar cómo funciona la función con un ejemplo.
 
+## Llamada de ejemplo:
+
+```scala
 val resultado = integracion(x => -x*x + 8*x - 12, 3, 5)
+```
 
+## Paso 1: Recepción de parámetros
 
-Paso 1: Recepción de parámetros
-
+```scala
 f = x => -x*x + 8*x - 12  // La función a integrar
 a = 3                      // Límite inferior
 b = 5                      // Límite superior
+```
 
+---
 
-Paso 2: Cálculo del punto medio
+## Paso 2: Cálculo del punto medio
 
+```scala
 val xBarra = (a + b) / 2.0
 // xBarra = (3 + 5) / 2.0 = 4.0
+```
 
+---
 
 Paso 3: Evaluación de la función en tres puntos
 
