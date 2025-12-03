@@ -118,10 +118,9 @@ f(b) = f(5) = -(5)^2 + 8*5 - 12 = 3
 
 ```scala
 return 7.333333...
-```scala
+```
 
-
-Ventajas de este Diseño
+## Ventajas de este Diseño
 ---
 1. Reutilización
 ---
@@ -177,11 +176,17 @@ val error = calcularError(esperado, obtenido)
 1. Funciones de Orden Superior
 integracion recibe una función como parámetro.
 
+---
+
 2. Inmutabilidad
 Todas las variables son val (no pueden cambiar).
 
+---
+
 3. Expresiones vs Declaraciones
 Todo es una expresión que devuelve un valor.
+
+---
 
 4. Sin Efectos Secundarios
 La función no modifica ningún estado externo.
