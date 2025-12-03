@@ -12,4 +12,4 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 
 ---
 
-## H
+### H
