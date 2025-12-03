@@ -122,7 +122,7 @@ return 7.333333...
 
 ## Ventajas de este Diseño
 ---
-1. Reutilización
+## 1. Reutilización
 ---
 La misma función integracion puede calcular la integral de cualquier función:
 
@@ -133,10 +133,10 @@ integracion(x => 1/(1+x*x), 0, 1)       // ∫₀¹ 1/(1+x²)dx
 ```
 ---
 
-2. Abstracción
+## 2. Abstracción
 No necesitamos saber los detalles de la función f, solo que recibe un Double y devuelve un Double.
 ---
-3. Composición
+## 3. Composición
 ---
 Podemos crear funciones más complejas combinando otras:
 
@@ -150,7 +150,7 @@ integracion(f, 0, 1)
 
 ---
 
-4. Inmutabilidad
+## 4. Inmutabilidad
 ---
 Todos los valores son val, lo que hace el código más seguro y predecible.
 
@@ -163,7 +163,7 @@ def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
 }
 ```
 
-Uso
+### Uso
 ```scala
 val esperado = 7.33
 val obtenido = 7.333333
@@ -173,22 +173,22 @@ val error = calcularError(esperado, obtenido)
 
 ## Conceptos de Programación Funcional Aplicados
 
-1. Funciones de Orden Superior
+## 1. Funciones de Orden Superior
 integracion recibe una función como parámetro.
 
 ---
 
-2. Inmutabilidad
+## 2. Inmutabilidad
 Todas las variables son val (no pueden cambiar).
 
 ---
 
-3. Expresiones vs Declaraciones
+## 3. Expresiones vs Declaraciones
 Todo es una expresión que devuelve un valor.
 
 ---
 
-4. Sin Efectos Secundarios
+## 4. Sin Efectos Secundarios
 La función no modifica ningún estado externo.
 Solo depende de sus parámetros.
 Siempre devuelve el mismo resultado para los mismos parámetros.
