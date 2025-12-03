@@ -1,8 +1,8 @@
-# 📘 Análisis de la Función: integracion
+# Análisis de la Función: integracion
 
 ---
 
-## 🔢 Código de la Función
+## Código de la Función
 
 ```scala
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
